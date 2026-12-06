@@ -1,0 +1,25 @@
+{
+  "name": "dukaanscan",
+  "version": "0.2.0",
+  "description": "Barcode billing, stock tracking and Udhar (credit) ledger for small shopkeepers. Offline-first Android app and web app.",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "build:web": "node scripts/build-web.js",
+    "android:sync": "npm run build:web && npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor-mlkit/barcode-scanning": "^7.0.0",
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/filesystem": "^7.0.0",
+    "@capacitor/share": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  },
+  "keywords": ["pos", "inventory", "barcode", "kirana", "udhar", "android", "offline-first"]
+}

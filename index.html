@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DukaanScan</title>
+  <meta name="theme-color" content="#17603f">
+  <meta name="description" content="Barcode billing, stock tracking and Udhar ledger for small shopkeepers. Works offline.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-head"><span id="shop-name">DukaanScan</span></header>
+  <main id="view"></main>
+  <nav id="nav" aria-label="Main"></nav>
+  <div id="toasts" aria-live="polite"></div>
+  <dialog id="dialog"></dialog>
+  <div id="print-area" aria-hidden="true"></div>
+  <datalist id="units">
+    <option value="pc"></option><option value="kg"></option><option value="g"></option>
+    <option value="litre"></option><option value="ml"></option><option value="packet"></option>
+    <option value="dozen"></option><option value="box"></option>
+  </datalist>
+  <script src="src/code128.js"></script>
+  <script src="src/store.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "DukaanScan",
+  "short_name": "DukaanScan",
+  "description": "Barcode billing, stock tracking and Udhar ledger for small shopkeepers.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#17603f",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
