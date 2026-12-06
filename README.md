@@ -12,6 +12,13 @@ vegetable shop do the same:
 4. Tap **Confirm as Paid**, **Add to Udhar** or **Cancel bill**. Stock goes down automatically.
 5. Get a reminder when a product is **running low**.
 
+## Download
+
+**[Download the Android app (DukaanScan.apk)](https://github.com/kritikanshswain009-commits/dukaanscan/releases/latest/download/DukaanScan.apk)**
+
+Open the file on your phone and allow "install unknown apps" when Android asks.
+All versions are listed under [Releases](https://github.com/kritikanshswain009-commits/dukaanscan/releases).
+
 ## Features
 
 | | |
@@ -28,6 +35,7 @@ vegetable shop do the same:
 | Offline | Installable PWA. Data is stored on the phone (`localStorage`) |
 
 ## Try it
+
 You need Node 18+ only to run the tiny dev server and the tests. The app itself is plain HTML, CSS and JavaScript.
 
 ```bash
@@ -116,6 +124,3 @@ so use **More, then Download backup** regularly.
 ## License
 
 [MIT](LICENSE)
-
-## Download it here
-You can download the app here: https://github.com/kritikanshswain009-commits/Dukaan-scan/actions/runs/47669443697/artifacts/15996296910
