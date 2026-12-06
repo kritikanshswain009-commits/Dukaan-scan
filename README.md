@@ -28,7 +28,6 @@ vegetable shop do the same:
 | Offline | Installable PWA. Data is stored on the phone (`localStorage`) |
 
 ## Try it
-
 You need Node 18+ only to run the tiny dev server and the tests. The app itself is plain HTML, CSS and JavaScript.
 
 ```bash
@@ -117,3 +116,6 @@ so use **More, then Download backup** regularly.
 ## License
 
 [MIT](LICENSE)
+
+## Download it here
+You can download the app here: https://github.com/kritikanshswain009-commits/Dukaan-scan/actions/runs/47669443697/artifacts/15996296910
